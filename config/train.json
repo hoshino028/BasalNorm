@@ -1,0 +1,1 @@
+{"split":"config/source_split.json","seed":42,"lr":0.0003,"epochs":40,"batch_size":64,"text_weight":0.01}

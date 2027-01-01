@@ -1,0 +1,20 @@
+diff --git a/main.py b/main.py
+index 295629c..155ba5a 100644
+--- a/main.py
++++ b/main.py
+@@ -20,7 +20,6 @@ from base.data_eeg import load_eeg_data
+ from base.data_meg import load_meg_data
+ from base.utils import update_config , ClipLoss, instantiate_from_config, get_device
+ 
+-device = get_device('auto')
+ 
+ def load_model(config,train_loader,test_loader):
+     model = {}
+@@ -331,6 +330,7 @@ def main():
+             mode='min' 
+         )
+ 
++    device = get_device('auto')
+     trainer = Trainer(log_every_n_steps=10, strategy=DDPStrategy(find_unused_parameters=False),callbacks=[early_stop_callback, checkpoint_callback],max_epochs=config['train']['epoch'], devices=[device],accelerator='cuda',logger=logger)
+     print(trainer.logger.log_dir)
+ 

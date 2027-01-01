@@ -1,0 +1,43 @@
+{
+  "split": "config/source_split.json",
+  "image": "dataset/ViT-H-14_features_train.pt",
+  "raw": "dataset/Preprocessed_data_250Hz",
+  "wave": "preprocessed_eeg_training.npy",
+  "shape": [
+    16540,
+    4,
+    63,
+    250
+  ],
+  "weights": "bench/weights",
+  "archive": "dataset/source_val",
+  "out": "dataset/val165",
+  "classes": 165,
+  "subjects": 10,
+  "pictures": 10,
+  "batch": 256,
+  "models": [
+    "ATM",
+    "NICE",
+    "EEGConformer"
+  ],
+  "seed": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "zipf": 1.2,
+  "head": 6,
+  "hot": 16,
+  "workers": 10,
+  "atol": 0.0001,
+  "ks": [
+    1,
+    4,
+    16
+  ],
+  "coverage": 0.2,
+  "score_tol": 1e-10
+}

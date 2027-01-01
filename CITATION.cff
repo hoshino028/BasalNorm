@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the BasalNorm manuscript and identify the software revision used."
+title: "BasalNorm: Winner-Discounted Background Normalization for Selective Online EEG-to-Image Retrieval"
+authors:
+  - family-names: Song
+    given-names: Jiawei
+  - family-names: Li
+    given-names: Jinyang
+  - family-names: Yu
+    given-names: Yingxia
+repository-code: "https://github.com/hoshino028/BasalNorm"
+license: MIT
+version: "1.0.0"
+date-released: "2027-01-01"

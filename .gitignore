@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env*
+dataset/
+generated/
+*.npz
+*.npy
+*.pt
+*.pth
+*.log
+bench/weights/
+bench/EEG_Image_decode/
+bench/UBP/
+bench/NeuroBridge/

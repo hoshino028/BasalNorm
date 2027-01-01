@@ -1,0 +1,33 @@
+[project]
+name = "basalnorm-eegconformer"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "torch==2.6.0",
+  "torchvision==0.21.0",
+  "numpy==1.26.4",
+  "scipy==1.15.3",
+  "einops==0.8.1",
+  "torchsummary==1.5.1",
+  "scikit-learn==1.6.1",
+  "matplotlib==3.10.0",
+  "pandas==2.2.3",
+  "tqdm==4.67.1",
+  "braindecode==0.8.1",
+  "skorch==1.1.0",
+  "mne==1.9.0",
+  "reformer-pytorch==1.4.4",
+  "clip-anytorch==2.6.0",
+  "open-clip-torch==2.31.0",
+  "transformers==4.49.0",
+  "tensorboard==2.19.0",
+  "torchmetrics==1.6.1"
+]
+
+[tool.uv]
+environments = ["sys_platform == 'linux' and platform_machine == 'x86_64'"]
+
+[[tool.uv.index]]
+name = "aliyun"
+url = "https://mirrors.aliyun.com/pypi/simple"
+default = true
